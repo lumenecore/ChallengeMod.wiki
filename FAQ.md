@@ -38,7 +38,7 @@
 
 Настройки доступны через Mod Menu, если установлена совместимая версия этого мода. За расположение элементов HUD отвечает режим настройки интерфейса.
 
-<img width="596" height="335" alt="image" src="https://github.com/user-attachments/assets/60bdc8d6-3989-46cc-bdc5-782a34d97e52" />
+<img width="456" height="269" alt="image" src="https://github.com/user-attachments/assets/d1aed81a-866f-4653-9eea-30df2b40653f" />
 
 ## 🐛 Как сообщить об ошибке?
 
