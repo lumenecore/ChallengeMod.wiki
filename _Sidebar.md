@@ -1,19 +1,16 @@
-**ChallengeMod — Вики**
-
-- [Главная](Home)
-
-**Игровые правила**
-- [Правила забега](Pravila-zabega)
-- [Задания](Zadaniya)
-- [Усложнения](Usloshneniya)
-- [Модификаторы](Modifikatory)
-
-**Помощь**
-- [Руководство](Rukovodstvo)
-- [Интерфейс и настройки](Interfeis)
-- [Частые вопросы](FAQ)
-- [Установка и совместимость](Ustanovka)
+<img width=100% alt="ChallengeMod" src="https://github.com/user-attachments/assets/7c7c9b66-4966-4344-b9e8-0daea89bea50" />
+- 🏠 [Главная](Главная)
 
 ---
 
-[Modrinth](https://modrinth.com/mod/challengemod) · [GitHub](https://github.com/lumenecore/ChallengeMod) · [Сообщить об ошибке](https://github.com/lumenecore/ChallengeMod/issues)
+**🎮 Игровые правила**
+- 📜 [Правила](Правила)
+- 🎯 [Задания](Задания)
+- ⚡ [Усложнения](Усложнения)
+- 🌀 [Модификаторы](Модификаторы)
+
+---
+
+**🛠️ Помощь**
+- 📦 [Установка и совместимость](Установка)
+- 💬 [Частые вопросы](FAQ)
