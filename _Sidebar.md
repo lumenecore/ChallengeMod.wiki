@@ -1,26 +1,19 @@
-**ChallengeMod Wiki**
+**ChallengeMod — Вики**
 
-- [Wiki overview](ChallengeMod-Wiki)
-- [Game system](Game-System)
-- [Difficulty and generation](Difficulty-and-Generation)
+- [Главная](Home)
 
-**Challenges**
-- [Challenge catalogue](Challenge-Catalogue)
-- [Challenges 1–17](Challenges-01-17)
-- [Challenges 18–36](Challenges-18-36)
-- [Challenges 37–51](Challenges-37-51)
+**Игровые правила**
+- [Правила забега](Pravila-zabega)
+- [Задания](Zadaniya)
+- [Усложнения](Usloshneniya)
+- [Модификаторы](Modifikatory)
 
-**Rules**
-- [Complications](Complications)
-- [Global modifiers](Global-Modifiers)
-- [Seed and rerolls](Seed-and-Rerolls)
+**Помощь**
+- [Руководство](Rukovodstvo)
+- [Интерфейс и настройки](Interfeis)
+- [Частые вопросы](FAQ)
+- [Установка и совместимость](Ustanovka)
 
-**Interface**
-- [Interface and customization](Interface-and-Customization)
-- [Developer mode](Developer-Mode)
+---
 
-**Reference**
-- [Compatibility](Compatibility)
-- [Troubleshooting](Troubleshooting)
-- [Modrinth](https://modrinth.com/mod/challengemod)
-- [Source repository](https://github.com/lumenecore/ChallengeMod)
+[Modrinth](https://modrinth.com/mod/challengemod) · [GitHub](https://github.com/lumenecore/ChallengeMod) · [Сообщить об ошибке](https://github.com/lumenecore/ChallengeMod/issues)
